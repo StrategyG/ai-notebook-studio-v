@@ -1,5 +1,13 @@
 # AI Notebook Studio V5 — Engineering transformation workspace
 
+> **Status (23 Dec 2026): reference / dormant — not production-ready (NO-GO).**
+> Part of the [StrategyG](https://github.com/StrategyG) repository family.
+> Only Stage 0-1 are documented/implemented; Stages 2-8 are not
+> implemented (see below). This repository is kept as an architecture
+> reference. Do not deploy or publish from this repository without an
+> explicit owner decision. No license file is present, so no usage
+> rights are granted by the repository being public.
+
 This branch is an incremental transformation of the Android prototype into the V5 institutional engineering platform. It must not be described as production-ready until its documented release gates pass.
 
 ## Current stage status
